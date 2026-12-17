@@ -1,0 +1,96 @@
+{
+  "title": "Chennai: 200 Years of Transformation (1826–2026)",
+  "framework": "SCALE",
+
+  "subject": {
+    "main": "The historical growth and transformation of Chennai city over 200 years",
+    "timeline": "1826 to 2026",
+    "focus": [
+      "Colonial Madras settlement",
+      "Traditional Tamil villages and communities",
+      "Growth of roads, railways and ports",
+      "Industrial development",
+      "IT corridors and technology parks",
+      "Modern skyscrapers and urban infrastructure"
+    ]
+  },
+
+  "composition": {
+    "camera_view": "Cinematic aerial drone view combined with ground-level street scenes",
+    "aspect_ratio": "16:9",
+    "camera_movement": "Smooth aerial flyovers, slow zoom-ins and continuous time-lapse transitions",
+    "scene_structure": "Show the same geographical viewpoints across different historical periods to highlight urban expansion",
+    "transitions": "Seamless morphing between historical buildings, roads, transport systems and modern infrastructure"
+  },
+
+  "action": {
+    "1826_1850": "Show Madras as a small coastal colonial settlement, with Fort St. George, traditional Tamil houses, bullock carts, fishermen, temples and sandy roads.",
+
+    "1850_1900": "Show the expansion of Madras, construction of railway lines, Madras Harbour, British-era buildings, educational institutions and busy traditional markets.",
+
+    "1900_1950": "Show the development of tramways, railway stations, electric lighting, roads, commercial buildings and increasing population.",
+
+    "1950_1980": "Show post-independence Madras expanding with industries, factories, residential colonies, buses, bridges, educational institutions and new urban neighbourhoods.",
+
+    "1980_2000": "Show rapid urbanisation, Anna Salai development, suburban expansion, improved road networks, commercial complexes and the beginning of the IT industry.",
+
+    "2000_2010": "Show the growth of OMR IT corridor, software companies, modern apartments, shopping malls, flyovers and increasing traffic.",
+
+    "2010_2020": "Show metro rail construction, elevated highways, modern hospitals, IT parks, high-rise residential buildings and expanding suburbs.",
+
+    "2020_2026": "Show today's Chennai as a modern metropolitan city with Chennai Metro, Chennai International Airport, IT parks, skyscrapers, modern residential communities, highways, green spaces and a developed coastline."
+  },
+
+  "location": {
+    "city": "Chennai, Tamil Nadu, India",
+    "historical_name": "Madras",
+    "landmarks": [
+      "Fort St. George",
+      "Marina Beach",
+      "Madras Harbour",
+      "Chennai Central Railway Station",
+      "Kapaleeshwarar Temple",
+      "Anna Salai",
+      "T. Nagar",
+      "Guindy",
+      "Old Mahabalipuram Road (OMR)",
+      "Chennai International Airport",
+      "Chennai Metro",
+      "Modern IT corridors"
+    ],
+    "geography": "Preserve Chennai's actual coastal geography, Bay of Bengal coastline, rivers and major landmarks throughout the transformation."
+  },
+
+  "aesthetic": {
+    "1826_1900": "Historically accurate colonial-era architecture, natural lighting, sepia tones and realistic traditional Tamil clothing.",
+    "1900_1950": "Vintage documentary film appearance, black-and-white footage gradually transitioning into colour.",
+    "1950_2000": "Warm nostalgic colours, realistic historical vehicles, buildings and urban development.",
+    "2000_2026": "Ultra-realistic 4K cinematic visuals, vibrant colours, realistic traffic, modern architecture and natural daylight.",
+    "overall_style": "Photorealistic historical documentary, cinematic storytelling, realistic urban evolution, smooth time transitions.",
+    "lighting": "Natural sunrise, golden-hour lighting and realistic atmospheric conditions.",
+    "quality": "4K UHD, highly detailed, realistic textures, cinematic depth and smooth motion."
+  },
+
+  "video_settings": {
+    "duration": "90 seconds",
+    "frame_rate": "24 FPS",
+    "aspect_ratio": "16:9",
+    "resolution": "4K",
+    "music": "Emotional orchestral background music blended with traditional Tamil instruments.",
+    "voiceover": "A powerful Tamil-English bilingual historical narration.",
+    "ending_text": "MADRAS TO CHENNAI: 200 YEARS OF GROWTH. ONE CITY. COUNTLESS STORIES.",
+    "final_scene": "A breathtaking aerial night view of modern Chennai with illuminated roads, buildings, Marina Beach and the coastline."
+  },
+
+  "negative_prompt": [
+    "No futuristic fantasy buildings",
+    "No incorrect geographical layout",
+    "No modern vehicles in historical scenes",
+    "No inaccurate historical architecture",
+    "No distorted buildings",
+    "No artificial-looking people",
+    "No sudden scene changes",
+    "No cartoon effects",
+    "No fictional landmarks"
+  ]
+}
