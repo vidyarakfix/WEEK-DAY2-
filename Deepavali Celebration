@@ -1,0 +1,69 @@
+
+{
+  "framework": "SCALE",
+  "title": "Grand Deepavali Celebration in the Chola Empire",
+
+  "Subject": {
+    "main_subject": "A joyful Deepavali celebration in an ancient Tamil village during the reign of Emperor Raja Raja Chola I.",
+    "people": "Tamil men, women, children and elderly people celebrating together.",
+    "clothing": "People wearing beautiful new traditional Chola-period Tamil clothing. Men wearing fresh white and colourful cotton veshti with angavastram. Women wearing elegant silk sarees in red, green, yellow and royal blue, with traditional gold jewellery. Children wearing colourful traditional silk clothes.",
+    "expressions": "Happy smiling faces, excitement, family bonding and festive joy.",
+    "details": "Traditional hairstyles, flowers in women's hair, gold ornaments and authentic historical Tamil appearances."
+  },
+
+  "Composition": {
+    "camera_view": "Wide cinematic view showing the entire village celebration.",
+    "foreground": "Children playing happily with traditional oil lamps, families exchanging sweets and women decorating house entrances with colourful kolam.",
+    "middle_ground": "Groups of villagers wearing new clothes, greeting relatives, sharing festive food and lighting rows of traditional clay oil lamps.",
+    "background": "Ancient Tamil houses, temple towers, decorated streets and a grand royal Chola architectural setting.",
+    "visual_balance": "Rich visual details with a natural arrangement of people, traditional houses and glowing lamps."
+  },
+
+  "Action": {
+    "main_activity": "Villagers celebrating Deepavali together with happiness and excitement.",
+    "activities": [
+      "Women lighting traditional oil lamps.",
+      "Children playing and enjoying the festival.",
+      "Families exchanging sweets and gifts.",
+      "Men greeting friends and relatives.",
+      "Women drawing beautiful colourful kolam.",
+      "Musicians playing traditional Tamil instruments.",
+      "People gathering together for a joyful festive celebration."
+    ],
+    "emotion": "Unity, prosperity, happiness, peace and cultural pride."
+  },
+
+  "Location": {
+    "place": "An ancient Tamil village in the Chola kingdom.",
+    "historical_period": "985 to 1014 CE, during the reign of Raja Raja Chola I.",
+    "architecture": "Traditional Chola-period Tamil houses with tiled roofs, wooden pillars, courtyards and magnificent stone temples inspired by Thanjavur.",
+    "environment": "A beautifully decorated village street filled with clay oil lamps, flower decorations, banana trees and festive kolam designs.",
+    "historical_accuracy": "Avoid modern buildings, electric lights, plastic decorations, modern clothing and contemporary objects."
+  },
+
+  "Aesthetic": {
+    "style": "Ultra-realistic historical cinematic photography.",
+    "lighting": "Warm golden evening light mixed with the soft glow of thousands of traditional oil lamps.",
+    "colour_palette": "Rich gold, deep red, royal blue, emerald green and warm orange.",
+    "atmosphere": "Magical, festive, royal, joyful and culturally authentic.",
+    "quality": "Highly detailed faces, realistic silk fabric, natural skin textures, intricate jewellery and historically inspired architecture.",
+    "resolution": "8K, ultra-high definition.",
+    "aspect_ratio": "16:9",
+    "camera_quality": "Professional cinematic wide-angle photography."
+  },
+
+  "negative_prompt": [
+    "Modern clothes",
+    "Electric lights",
+    "Modern buildings",
+    "Cars and motorcycles",
+    "Plastic decorations",
+    "Western architecture",
+    "Modern fireworks",
+    "Fantasy costumes",
+    "Cartoon characters",
+    "Blurred faces",
+    "Distorted hands",
+    "Artificial-looking people"
+  ]
+}
